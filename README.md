@@ -45,7 +45,7 @@ The application combines document processing, semantic search, vector databases,
 | Framework       | LangChain             |
 | Embeddings      | Sentence Transformers |
 | Vector Database | ChromaDB              |
-| LLM             | Ollama (Llama 3.1)    |
+| LLM             | Ollama (Llama 3.2)    |
 | PDF Processing  | PyPDF                 |
 | DOCX Processing | python-docx           |
 
@@ -94,7 +94,7 @@ Retrivara/
 ├── requirements.txt
 ├── README.md
 │
-└── chroma_db/
+└── images/
 ```
 
 ---
@@ -123,7 +123,7 @@ https://ollama.com
 Pull the required model:
 
 ```bash
-ollama pull llama3.1
+ollama pull llama3.2
 ```
 
 Start Ollama:
@@ -158,14 +158,4 @@ http://localhost:8501
 
 ## 👩‍💻 Author
 
-**Varsha **
-
-Master's Student in Data Science
-
-Areas of Interest:
-
-* Artificial Intelligence
-* Machine Learning
-* Generative AI
-* Computational Biology
-* Healthcare Analytics
+**Varsha Tamilselvan**, AI / ML Engineer. [GitHub](https://github.com/Varsha-Tamilselvan) · [LinkedIn](https://linkedin.com/in/varshatamilselvan)
